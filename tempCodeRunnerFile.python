@@ -1,0 +1,12 @@
+number=3
+number=original
+
+
+number+=6
+number*=2
+number-=4
+number/=2
+number-=original
+
+print("number", original)
+print("result")

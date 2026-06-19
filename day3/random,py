@@ -1,0 +1,11 @@
+import random
+
+roll = random.randint(1,6)
+print("you rolled :", roll)
+
+print("random pick ", random.choice (["rock","paper","scissors"]))
+
+#create a coin flip 
+
+
+print("random flip", random.choice(["tails","head"]) )
